@@ -7,6 +7,9 @@ readme = "README.md"
 requires-python = ">=3.13,<4.0"
 dependencies = [
     "fastapi[standard]",
+    "sqlalchemy",
+    "alembic",
+    "pydantic-settings",
 ]
 
 [dependency-groups]
@@ -31,7 +34,7 @@ select = ["I", "F", "E", "W", "PL", "PT"]
 preview = true
 quote-style = "single"
 
-[tool.pytest]
+[tool.pytest.ini_options]
 pythonpath = ["."]
 addopts = ["-p", "no:warnings", "--cov=app", "--cov-context=test"]
 testpaths = ["teste"]
